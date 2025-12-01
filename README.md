@@ -7,8 +7,12 @@ Trabajar con ramas.
 Publicar en GitHub.
 
 
+
 Instruccion de la rama instrucciones1
 
 ## Instrucciones de uso
 - Este proyecto es una práctica de Git.
 - Aquí aprenderás a manejar repositorios locales y remotos.
+=======
+Instruccion de la rama instrucciones1 ----conflicto
+>

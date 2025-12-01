@@ -7,4 +7,4 @@ Trabajar con ramas.
 Publicar en GitHub.
 
 
-Instruccion de la rama instrucciones1
+Instruccion de la rama instrucciones1 ----conflicto

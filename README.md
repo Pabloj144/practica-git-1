@@ -5,3 +5,6 @@ Hacer cambios.
 Crear commits.
 Trabajar con ramas.
 Publicar en GitHub.
+
+
+Instruccion de la rama instrucciones1
